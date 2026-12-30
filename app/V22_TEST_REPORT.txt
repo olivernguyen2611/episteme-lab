@@ -1,0 +1,39 @@
+PASS Library links
+PASS GS02 title
+PASS Schatzker 1
+PASS Schatzker 2
+PASS Schatzker 3
+PASS Schatzker 4
+PASS Schatzker 5
+PASS Schatzker 6
+PASS Column M
+PASS Column L
+PASS Column PM
+PASS Column PL
+PASS Approach 1 layers
+PASS Approach 2 layers
+PASS Approach 3 layers
+PASS Approach 4 layers
+PASS Toggle risk layer
+PASS Fixation raft
+PASS Fixation buttress
+PASS Fixation dual
+PASS Original mode
+PASS Evidence mode
+PASS Urgent incorrect feedback
+PASS Urgent correct feedback
+PASS Flashcard visible
+PASS Flashcard next
+PASS Critical MCQ feedback
+PASS MCQ grading
+PASS Review date
+PASS Storage shim records text and score
+PASS PDF local blob URL
+PASS GS02 mobile overflow
+PASS GS01 title
+PASS GS01 smoke controls executed
+PASS GS01 mobile overflow
+PASS No uncaught page errors
+TOTAL 36
+
+Method: Chromium, direct HTML injection, storage shim; PDF blob and page fragment only. Not native device or persistent-storage verification.

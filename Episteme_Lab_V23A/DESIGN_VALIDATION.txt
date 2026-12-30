@@ -1,0 +1,10 @@
+PASS: 27 unique review IDs: 27
+PASS design arithmetic I 12x4: 64
+PASS design arithmetic EI: 7040000
+PASS design arithmetic I 12x8: 512
+PASS design arithmetic rotation: 9
+PASS design arithmetic hollow retention: 0.9375
+PASS design arithmetic 10x4: 53.333333
+PASS design arithmetic equal area: 2.25
+PASS design arithmetic D1: 104.16667
+No browser/Three.js/clinical/rights/device tests run in Phase 2.3A. No code modified.

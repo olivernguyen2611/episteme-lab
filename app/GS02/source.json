@@ -1,0 +1,382 @@
+{
+  "name": "tibia.pdf",
+  "hash": "39dabf9b9559c54e399516592c50d379a1f3a00bd84e58d61b0f187d40fb5fa0",
+  "size": 9266985,
+  "total": 28,
+  "rows": [
+    [
+      1,
+      "T01",
+      "Giải phẫu",
+      "anatomy"
+    ],
+    [
+      2,
+      "T02",
+      "CT và cấu hình gãy",
+      "classify"
+    ],
+    [
+      3,
+      "T03",
+      "Phân loại Schatzker",
+      "classify"
+    ],
+    [
+      4,
+      "T03b",
+      "Cột sau",
+      "classify"
+    ],
+    [
+      5,
+      "T04",
+      "Dấu hiệu trên phim",
+      "assess"
+    ],
+    [
+      6,
+      "T05",
+      "Điều trị và tư thế",
+      "treatment"
+    ],
+    [
+      7,
+      "T06",
+      "Hình 20.8 · Trước ngoài",
+      "atlas"
+    ],
+    [
+      8,
+      "T06b",
+      "Hình 20.10 · Sau trong",
+      "atlas"
+    ],
+    [
+      9,
+      "T07a",
+      "Bảng hình thái và cố định",
+      "fixation"
+    ],
+    [
+      10,
+      "T07b",
+      "Bảng tiếp theo",
+      "fixation"
+    ],
+    [
+      11,
+      "T07",
+      "Hình 20.13 · Tách–lún",
+      "fixation"
+    ],
+    [
+      12,
+      "T08",
+      "Biến chứng sớm",
+      "follow"
+    ]
+  ],
+  "inventory": [
+    {
+      "page": 1,
+      "anchors": [
+        "T01"
+      ],
+      "objects": [
+        "Fig. 20.1",
+        "Fig. 19.2",
+        "Fig. 3.8",
+        "Fig. 19.3"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 2,
+      "anchors": [
+        "T02"
+      ],
+      "objects": [
+        "Fig. 20.2",
+        "Fig. 3.7",
+        "Fig. 20.1"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 3,
+      "anchors": [
+        "T03"
+      ],
+      "objects": [
+        "Fig. 20.2"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 4,
+      "anchors": [
+        "T03b"
+      ],
+      "objects": [
+        "Fig. 20.4",
+        "Fig. 1.23",
+        "Fig. 20.3",
+        "Table 20.1"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 5,
+      "anchors": [
+        "T04"
+      ],
+      "objects": [
+        "Fig. 20.5",
+        "Fig. 20.6"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 6,
+      "anchors": [
+        "T05"
+      ],
+      "objects": [
+        "Fig. 20.31",
+        "Fig. 3.7",
+        "Fig. 20.7",
+        "Fig. 20.8",
+        "Fig. 20.9"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 7,
+      "anchors": [
+        "T06"
+      ],
+      "objects": [
+        "Fig. 20.8",
+        "Fig. 20.9",
+        "Fig. 20.10"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 8,
+      "anchors": [
+        "T06b"
+      ],
+      "objects": [
+        "Fig. 20.10",
+        "Fig. 20.12",
+        "Fig. 20.11"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 9,
+      "anchors": [
+        "T07a"
+      ],
+      "objects": [
+        "Table 20.1",
+        "Fig. 20.13",
+        "Fig. 20.12"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 10,
+      "anchors": [
+        "T07b"
+      ],
+      "objects": [
+        "Fig. 20.14",
+        "Figure 20.14",
+        "Table 20.1"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 11,
+      "anchors": [
+        "T07"
+      ],
+      "objects": [
+        "Fig. 20.12",
+        "Fig. 20.13",
+        "Table 20.1"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 12,
+      "anchors": [
+        "T08"
+      ],
+      "objects": [
+        "Fig. 19.3",
+        "Fig. 1.21"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 13,
+      "anchors": [],
+      "objects": [
+        "Fig. 20.14",
+        "Table 20.1"
+      ],
+      "status": "outside"
+    },
+    {
+      "page": 14,
+      "anchors": [],
+      "objects": [
+        "Fig. 3.7",
+        "Fig. 20.15",
+        "Fig. 20.16"
+      ],
+      "status": "outside"
+    },
+    {
+      "page": 15,
+      "anchors": [],
+      "objects": [
+        "Fig. 20.17",
+        "Fig. 20.18",
+        "Fig. 20.16"
+      ],
+      "status": "outside"
+    },
+    {
+      "page": 16,
+      "anchors": [],
+      "objects": [
+        "Fig. 20.17",
+        "Fig. 20.18"
+      ],
+      "status": "outside"
+    },
+    {
+      "page": 17,
+      "anchors": [],
+      "objects": [
+        "Fig. 20.19",
+        "Fig. 20.30",
+        "Figure 20.15"
+      ],
+      "status": "outside"
+    },
+    {
+      "page": 18,
+      "anchors": [],
+      "objects": [
+        "Fig. 20.20",
+        "Fig. 18.24",
+        "Fig. 20.21",
+        "Fig. 20.25",
+        "Fig. 20.22"
+      ],
+      "status": "outside"
+    },
+    {
+      "page": 19,
+      "anchors": [],
+      "objects": [
+        "Fig. 20.24",
+        "Fig. 20.23",
+        "Fig. 18.20",
+        "Fig. 20.26"
+      ],
+      "status": "outside"
+    },
+    {
+      "page": 20,
+      "anchors": [],
+      "objects": [
+        "Fig. 20.20",
+        "Fig. 20.21"
+      ],
+      "status": "outside"
+    },
+    {
+      "page": 21,
+      "anchors": [],
+      "objects": [
+        "Fig. 20.24",
+        "Fig. 20.22",
+        "Fig. 20.23"
+      ],
+      "status": "outside"
+    },
+    {
+      "page": 22,
+      "anchors": [],
+      "objects": [
+        "Fig. 20.25",
+        "Fig. 18.33",
+        "Fig. 20.26",
+        "Fig. 20.27",
+        "Fig. 20.28"
+      ],
+      "status": "outside"
+    },
+    {
+      "page": 23,
+      "anchors": [],
+      "objects": [
+        "Fig. 20.25"
+      ],
+      "status": "outside"
+    },
+    {
+      "page": 24,
+      "anchors": [],
+      "objects": [
+        "Fig. 20.26",
+        "Fig. 20.27",
+        "Fig. 20.29",
+        "Fig. 20.30"
+      ],
+      "status": "outside"
+    },
+    {
+      "page": 25,
+      "anchors": [],
+      "objects": [
+        "Fig. 20.28",
+        "Fig. 20.29",
+        "Fig. 20.30"
+      ],
+      "status": "outside"
+    },
+    {
+      "page": 26,
+      "anchors": [],
+      "objects": [
+        "Fig. 20.31",
+        "Fig. 20.32",
+        "Fig. 18.7"
+      ],
+      "status": "outside"
+    },
+    {
+      "page": 27,
+      "anchors": [],
+      "objects": [
+        "Fig. 3.8",
+        "Fig. 3.24"
+      ],
+      "status": "outside"
+    },
+    {
+      "page": 28,
+      "anchors": [],
+      "objects": [],
+      "status": "outside"
+    }
+  ]
+}

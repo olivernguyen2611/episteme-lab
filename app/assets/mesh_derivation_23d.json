@@ -1,0 +1,63 @@
+{
+  "source_sha256": "b62e434c0b26d758dd479845b0e5845ebca5b0b2a8131aa813cda235f11fbf2c",
+  "units": "display mm (GLB meters x 1000)",
+  "plane_cuts_mm": {
+    "proximal_y": -38,
+    "medial_x": -8,
+    "rim_x": -23,
+    "depression_y": -13
+  },
+  "original_area_mm2": 17626.816404298334,
+  "partition_area_mm2": 17626.816404298334,
+  "parts": {
+    "Body": {
+      "triangles": 9199,
+      "bounds": [
+        [
+          -23.561751890481535,
+          -119.99999731779099,
+          -34.26779806613922
+        ],
+        [
+          29.631001874804497,
+          4.153992049396038,
+          26.322005316615105
+        ]
+      ],
+      "area": 14340.324454092446
+    },
+    "Split": {
+      "triangles": 1908,
+      "bounds": [
+        [
+          -40.767304599285126,
+          -38.0,
+          -24.297690485713648
+        ],
+        [
+          -23.0,
+          -2.3383822992976615,
+          20.13216999158251
+        ]
+      ],
+      "area": 2360.7809504188085
+    },
+    "Depression": {
+      "triangles": 989,
+      "bounds": [
+        [
+          -23.0,
+          -13.0,
+          -26.28875441743314
+        ],
+        [
+          -8.0,
+          3.445984097197652,
+          19.9083869910419
+        ]
+      ],
+      "area": 925.7109997870792
+    }
+  },
+  "limitations": "No caps; open surfaces; idealized plane partitions on a real CT-derived surface, not actual fracture, not anatomical segmentation or validated orientation."
+}

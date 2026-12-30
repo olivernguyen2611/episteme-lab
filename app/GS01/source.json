@@ -1,0 +1,515 @@
+{
+  "name": "chap1.pdf",
+  "hash": "eb97559609cc193f6e1c67b69f208d5ff5985c7bdaed07c5bb3e292233104357",
+  "size": 6438534,
+  "total": 51,
+  "rows": [
+    [
+      3,
+      "B-E",
+      "Bảng 1-1 · Vật liệu",
+      "theory"
+    ],
+    [
+      4,
+      "B-S",
+      "Hình 1-2 · Ứng suất và biến dạng",
+      "theory"
+    ],
+    [
+      5,
+      "B-I",
+      "Hình học tiết diện",
+      "lab"
+    ],
+    [
+      6,
+      "B-EI",
+      "Hình 1-4 · Tăng chiều dày",
+      "worked"
+    ],
+    [
+      8,
+      "B-M",
+      "Hình 1-5 · Cánh tay đòn",
+      "theory"
+    ],
+    [
+      27,
+      "B-F",
+      "Hình 1-22 · Nhịp cố định",
+      "transfer"
+    ],
+    [
+      42,
+      "B-K",
+      "Độ cứng và sức bền",
+      "evidence"
+    ]
+  ],
+  "inventory": [
+    {
+      "page": 1,
+      "anchors": [],
+      "objects": [],
+      "status": "pending manual review"
+    },
+    {
+      "page": 2,
+      "anchors": [],
+      "objects": [
+        "Fig. 1-1",
+        "Figure 1-1",
+        "Table 1-1"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 3,
+      "anchors": [
+        "B-E"
+      ],
+      "objects": [
+        "TABLE 1-1",
+        "Fig. 1-2"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 4,
+      "anchors": [
+        "B-S"
+      ],
+      "objects": [
+        "Figure 1-2",
+        "Fig. 1-3"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 5,
+      "anchors": [
+        "B-I"
+      ],
+      "objects": [
+        "Figure 1-3",
+        "Fig. 1-4"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 6,
+      "anchors": [
+        "B-EI"
+      ],
+      "objects": [
+        "Figure 1-4",
+        "Fig. 1-5"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 7,
+      "anchors": [],
+      "objects": [],
+      "status": "pending manual review"
+    },
+    {
+      "page": 8,
+      "anchors": [
+        "B-M"
+      ],
+      "objects": [
+        "Figure 1-5",
+        "Fig. 1-5",
+        "Table 1-2",
+        "Table 1-3",
+        "Fig. 1-6",
+        "TABLE 1-2"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 9,
+      "anchors": [],
+      "objects": [
+        "TABLE 1-3"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 10,
+      "anchors": [],
+      "objects": [
+        "Figure 1-6",
+        "Fig. 1-7",
+        "Figure 1-7"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 11,
+      "anchors": [],
+      "objects": [
+        "Fig. 1-8",
+        "Figure 1-8"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 12,
+      "anchors": [],
+      "objects": [
+        "TABLE 1-4",
+        "Table 1-4"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 13,
+      "anchors": [],
+      "objects": [
+        "Fig. 1-9"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 14,
+      "anchors": [],
+      "objects": [
+        "Figure 1-9",
+        "TABLE 1-5",
+        "Table 1-5",
+        "Fig. 1-10"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 15,
+      "anchors": [],
+      "objects": [
+        "Figure 1-10"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 16,
+      "anchors": [],
+      "objects": [],
+      "status": "pending manual review"
+    },
+    {
+      "page": 17,
+      "anchors": [],
+      "objects": [
+        "Figure 1-11",
+        "Fig. 1-12",
+        "Table 1-6"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 18,
+      "anchors": [],
+      "objects": [
+        "Figure 1-12",
+        "Fig. 1-13",
+        "TABLE 1-6",
+        "Fig. 1-14",
+        "Fig. 1-15"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 19,
+      "anchors": [],
+      "objects": [
+        "Figure 1-13"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 20,
+      "anchors": [],
+      "objects": [
+        "Figure 1-14",
+        "Figure 1-15",
+        "Fig. 1-16"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 21,
+      "anchors": [],
+      "objects": [
+        "Figure 1-16",
+        "Fig. 1-18"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 22,
+      "anchors": [],
+      "objects": [
+        "Figure 1-17",
+        "Figure 1-18"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 23,
+      "anchors": [],
+      "objects": [
+        "Fig. 1-19",
+        "Figure 1-19",
+        "Table 1-7"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 24,
+      "anchors": [],
+      "objects": [
+        "TABLE 1-7",
+        "Fig. 1-20",
+        "Figure 1-20"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 25,
+      "anchors": [],
+      "objects": [
+        "Fig. 1-21"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 26,
+      "anchors": [],
+      "objects": [
+        "Figure 1-21",
+        "Fig. 1-21",
+        "Fig. 1-22"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 27,
+      "anchors": [
+        "B-F"
+      ],
+      "objects": [
+        "Figure 1-22",
+        "Fig. 1-22",
+        "Fig. 1-23"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 28,
+      "anchors": [],
+      "objects": [
+        "Figure 1-23",
+        "Fig. 1-24"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 29,
+      "anchors": [],
+      "objects": [
+        "Fig. 1-25",
+        "Figure 1-24",
+        "Fig. 1-26"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 30,
+      "anchors": [],
+      "objects": [
+        "Figure 1-25",
+        "Figure 1-26"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 31,
+      "anchors": [],
+      "objects": [
+        "Fig. 1-26",
+        "Fig. 1-27",
+        "Figure 1-27"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 32,
+      "anchors": [],
+      "objects": [
+        "Fig. 1-28",
+        "Figure 1-28"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 33,
+      "anchors": [],
+      "objects": [
+        "Fig. 1-29",
+        "Fig. 1-30",
+        "Fig. 1-31",
+        "Figure 1-29"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 34,
+      "anchors": [],
+      "objects": [
+        "Figure 1-30"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 35,
+      "anchors": [],
+      "objects": [
+        "Figure 1-31"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 36,
+      "anchors": [],
+      "objects": [
+        "Fig. 1-32",
+        "Fig. 1-33"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 37,
+      "anchors": [],
+      "objects": [
+        "Figure 1-32",
+        "Figure 1-33"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 38,
+      "anchors": [],
+      "objects": [
+        "Fig. 1-34",
+        "Fig. 1-35",
+        "Fig. 1-36",
+        "Fig. 1-37"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 39,
+      "anchors": [],
+      "objects": [
+        "Figure 1-34",
+        "Figure 1-35"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 40,
+      "anchors": [],
+      "objects": [
+        "Figure 1-36",
+        "Fig. 1-38"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 41,
+      "anchors": [],
+      "objects": [
+        "Figure 1-37",
+        "Figure 1-38"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 42,
+      "anchors": [
+        "B-K"
+      ],
+      "objects": [
+        "Fig. 1-39",
+        "Fig. 1-40",
+        "Figure 1-39"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 43,
+      "anchors": [],
+      "objects": [
+        "Figure 1-40",
+        "Fig. 1-41",
+        "Figure 1-41"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 44,
+      "anchors": [],
+      "objects": [
+        "Fig. 1-42"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 45,
+      "anchors": [],
+      "objects": [
+        "Figure 1-42",
+        "Fig. 1-42"
+      ],
+      "status": "pending manual review"
+    },
+    {
+      "page": 46,
+      "anchors": [],
+      "objects": [],
+      "status": "pending manual review"
+    },
+    {
+      "page": 47,
+      "anchors": [],
+      "objects": [],
+      "status": "pending manual review"
+    },
+    {
+      "page": 48,
+      "anchors": [],
+      "objects": [],
+      "status": "pending manual review"
+    },
+    {
+      "page": 49,
+      "anchors": [],
+      "objects": [],
+      "status": "pending manual review"
+    },
+    {
+      "page": 50,
+      "anchors": [],
+      "objects": [],
+      "status": "pending manual review"
+    },
+    {
+      "page": 51,
+      "anchors": [],
+      "objects": [],
+      "status": "pending manual review"
+    }
+  ]
+}

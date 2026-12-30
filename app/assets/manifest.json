@@ -1,0 +1,20 @@
+{
+  "id": "vsd010-region",
+  "revision": "2.3B",
+  "uri": "assets/knee_R_010_region.glb",
+  "sha256": "b62e434c0b26d758dd479845b0e5845ebca5b0b2a8131aa813cda235f11fbf2c",
+  "provenance": "https://doi.org/10.5281/zenodo.8316730",
+  "license": "CC BY-NC-SA 4.0",
+  "attribution": "Maximilian C. M. Fischer",
+  "units": "m",
+  "coordinateFrame": "x,-z of display plane and height per SOURCE_010.md. Mapping (x,z,-y) after centering.",
+  "side": "R",
+  "structureIds": [
+    "Femur_R",
+    "Tibia_R",
+    "Fibula_R",
+    "Patella_R"
+  ],
+  "validationStatus": "educational preview only",
+  "restrictions": "Noncommercial, ShareAlike, no clinical measurements"
+}
