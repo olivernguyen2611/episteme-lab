@@ -1,0 +1,9 @@
+*.pdf
+*.dcm
+*.dicom
+*.zip
+*.env
+node_modules/
+*-23E.json
+*progress*.json
+.DS_Store
